@@ -4,9 +4,14 @@ Welcome to the ChatFormatter wiki!
 
 ### Features:
 - PlaceholderAPI Support
-- [MiniMessages Support](https://docs.adventure.kyori.net/minimessage/format.html) 
+- [MiniMessages Support](https://docs.adventure.kyori.net/minimessage/format.html) with Legacy Colors Support!
 - Template System
 - Custom Placeholders System
+
+#### Useful links:
+- [Web UI](https://webui.adventure.kyori.net)
+- [MiniMessages Format](https://docs.adventure.kyori.net/minimessage/format.html) 
+
 
 #### config.yml
 ```yaml
@@ -59,3 +64,7 @@ placeholders:
   {arrow_right}: "»"
   {arrow_left}: "«"
 ```
+
+#### Screenshots:
+
+
