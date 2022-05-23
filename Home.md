@@ -1,6 +1,6 @@
 Welcome to the ChatFormatter wiki!
 
-## This plugin requires PlaceholderAPI and Vault to run!
+WARRNING! This plugin requires PlaceholderAPI and Vault to run!
 
 ### Features:
 - PlaceholderAPI Support
@@ -8,12 +8,12 @@ Welcome to the ChatFormatter wiki!
 - Template System
 - Custom Placeholders System
 
-#### Useful links:
+### Useful links:
 - [Web UI](https://webui.adventure.kyori.net)
 - [MiniMessages Format](https://docs.adventure.kyori.net/minimessage/format.html) 
 
 
-#### config.yml
+### config.yml
 ```yaml
 #    ____ _           _   _____      ChatFormatter       _   _            
 #   / ___| |__   __ _| |_|  ___|__  _ __ _ __ ___   __ _| |_| |_ ___ _ __ 
