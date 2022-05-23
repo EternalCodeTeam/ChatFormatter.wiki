@@ -65,6 +65,5 @@ placeholders:
   {arrow_left}: "«"
 ```
 
-#### Screenshots:
 
 
